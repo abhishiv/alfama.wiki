@@ -1,1 +1,1 @@
-Welcome to the rocky7 wiki!
+Welcome to the wiki!
